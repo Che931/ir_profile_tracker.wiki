@@ -8,20 +8,20 @@ First you have to visit [this page](https://www.dropbox.com/developers/apps/crea
 When your app is created, you will be redirected to the settings page (you can see all your apps in my apps). In the Oath2 section, click generate button and copy the token. It will be used later in the script to make API calls. __Of course don't share it because it gives full dropbox access__.
 
 ![](https://cdn.discordapp.com/attachments/520464721032511488/547889123977986084/Dropbox.PNG)
-*Image showing where you can find generate button*
+
 
 In order to store the file you can create a new folder or use any that is available. Remember its path because is important for the next step.
 
 
 ## 2. Python Script
 
-Before you can run it, you have to install Dropbox library. I recommend you use a virtualenv to manage dependencies:
+First you have to install Dropbox library. I recommend you use a virtualenv to manage dependencies. You can have this script in the ir_profile_tracker folder if you wish but not share virtualenv.
 
 ```bash
 $ pip install dropbox
 ```
 
-And then copy this code to a .py file.
+Copy this code to a .py file and make it executable.
 
 ```python
 from dropbox import Dropbox, files
@@ -41,5 +41,9 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+
+
+
 
 
