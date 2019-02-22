@@ -49,6 +49,13 @@ CSV_FILE = 'myteam.csv'
 CSV_FILE = '/home/pi/ir_profile_tracker/myteam.csv'
 ```
 
+**DROPBOX_PATH** contains the Dropbox folder where the file will be stored. You must include path and filename. For example:
+```python
+DROPBOX_PATH = '/ir-files/myteam.csv'
+DROPBOX_PATH = '/ir-files/stats/myteam.csv'
+DROPBOX_PATH = 'myteam.csv' # It'll be stored in your Dropbox root.
+```
+
 
 
 
