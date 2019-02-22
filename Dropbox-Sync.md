@@ -43,6 +43,13 @@ if __name__ == "__main__":
     main()
 ```
 
+**CSV_FILE** contains the path where csv file is stored. For example:
+```python
+CSV_FILE = 'myteam.csv'
+CSV_FILE = '/home/pi/ir_profile_tracker/myteam.csv'
+```
+
+
 
 
 
