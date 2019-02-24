@@ -1,4 +1,4 @@
-This guide contains the steps to upload the generated csv file to Dropbox and have it available anywhere. This is very useful if you want to run it in a Raspberry Pi or private server. Feel free to share it!
+This guide contains the steps to upload the generated csv file to Dropbox and have it available anywhere. This is very useful if you want to run it in a Raspberry Pi or on a private server. Feel free to share it!
 
 ## 1.Dropbox App
 
