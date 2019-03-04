@@ -33,7 +33,6 @@ DROPBOX_PATH = "DROPBOX FOLDER/FILENAME"
 def main():
     dpx = Dropbox(ACCESS_TOKEN)
 
-    #/home/pi/ir_profile_tracker/output/drivers.csv
     with open(CSV_FILE, 'rb') as file:
         dpx.files_upload(file.read(),DROPBOX_PATH , mode=files.WriteMode.overwrite)
 
